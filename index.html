@@ -273,7 +273,7 @@ footer{padding:28px max(5vw,16px) 40px;text-align:center;color:var(--mute);font-
 const skills=[
  {t:'Languages',c:'var(--red)',i:['C++','Java','Python','JavaScript','Kotlin','C','SQL']},
  {t:'Frameworks & libraries',c:'var(--blue)',i:['React','Node.js','JavaFX','Android SDK','NumPy','Matplotlib']},
- {t:'Databases & tools',c:'var(--green)',i:['MySQL','phpMyAdmin','Git & GitHub','Android Studio','IntelliJ IDEA','NetBeans','VS Code','Google Colab']}
+ {t:'Databases & tools',c:'var(--green)',i:['MySQL','phpMyAdmin','Git & GitHub','Android Studio','IntelliJ IDEA','Eclipse','NetBeans','VS Code','Google Colab']}
 ];
 const ints=['Machine learning','Deep learning','Human-computer interaction','Real-time data processing','VR & AR','Software engineering'];
 document.getElementById('skg').innerHTML=skills.map(s=>`<div class="skc" style="--c:${s.c}"><h3>${s.t}</h3><div class="chips">${s.i.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
@@ -289,6 +289,7 @@ const projects=[
  {n:'Gender Classification from Facial Images',c:'ai',k:'Contract project · Machine learning',d:'A convolutional neural network that predicts gender from face photos, trained on the UTKFace dataset. I balanced the classes, preprocessed the images with OpenCV and used early stopping to prevent overfitting. The model reached 88.4% accuracy on held-out test images.',s:'Python · TensorFlow/Keras · OpenCV · CNN',none:'Paid contract work · private code'},
  {n:'Facial Landmark Detection',c:'ai',k:'Contract project · Computer vision',d:'A CNN that finds key facial points (eyes, nose and mouth corners) in face photos, trained on the CelebA dataset. I built the data pipeline and benchmarked the model against Google\'s MediaPipe.',s:'Python · TensorFlow/Keras · MediaPipe · OpenCV',none:'Paid contract work · private code'},
  {n:'Global Currency Converter',c:'mob',k:'Contract project · Android',d:'An Android app for fast multi-currency conversion using live exchange rates from an API, which keeps working offline with cached rates. It also has conversion history and settings for default currency, language and light or dark theme.',s:'Java · XML · Android Studio · REST API · Local storage',none:'Paid contract work · private code'},
+ {n:'Scientific Calculator',c:'sw',k:'Contract project · Desktop app',d:'A Java desktop calculator with arithmetic, trigonometric, hyperbolic, logarithmic and factorial functions, plus prime checks, permutations and combinations. I designed it with clean OOP: an abstract base class, inheritance and functional interfaces.',s:'Java · Swing · OOP · Eclipse',none:'Paid contract work · private code'},
  {n:'Law Firm System',c:'sw',d:'Class hierarchies for clients, cases and lawyers, using encapsulation, inheritance and code reuse to model a law firm\'s daily operations.',s:'Java · OOP',u:G+'/OOP_LAW_FIRM',l:'View code'},
  {n:'Child Vaccination System',c:'web',d:'A database-backed web system for child registration and vaccine tracking, with tables and relationships modelled in MySQL.',s:'HTML · CSS · JavaScript · MySQL'},
  {n:'Maze Solver using A*',c:'ai',d:'An A* pathfinding implementation with a Manhattan-distance heuristic, tested across varied grid layouts and obstacles.',s:'Python · Search algorithms',u:G+'/Ai-Project',l:'View code'},
